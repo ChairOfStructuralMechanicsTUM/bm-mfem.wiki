@@ -3,17 +3,17 @@
 * Matlab, am Besten in der Version R2017
 * Ein Account auf <http://github.com>
 
-# github.com
+# Einstellungen auf github.com
 * Private Email-Adresse verstecken: Unter *Profile -> Settings -> Emails* die Option *Keep my email adress private* auswählen.
 
-# Git
+# Einstellungen in Git for Windows
 * Damit die Änderungen am Repository richtig zugeordnet werden können, müssen der Benutzername und die Email-Adresse hinterlegt werden.
 * Dazu die Eingabeaufforderung öffnen und die folgenden Befehle eingeben:  
-`git config --global user.email "MYNAME@users.noreply.github.com"`,  
-`git config --global user.name "MYNAME"`  
+`git config --global user.email "USERNAME@users.noreply.github.com"`,  
+`git config --global user.name "USERNAME"`  
 und `USERNAME` durch den Benutzernamen auf github ersetzen.
 
-# Matlab
+# Klonen des Repositorys in Matlab
 * Das Repository muss mit Matlab verbunden werden, die vollständige Dokumentation ist verfügbar unter <https://de.mathworks.com/help/matlab/source-control.html> unter dem Stichwort *Git*.
 * In Matlab zum Ordner navigieren, in dem der Code abgelegt werden soll
 * Rechtsklick in der Ordneransicht und *Source Control -> Manage Files...* auswählen.
