@@ -113,3 +113,16 @@ $EndElements
 ```
 
 # Netzerstellung mit Gmsh
+Das Open-Source Programm [Gmsh](http://gmsh.info/) kann auch dazu verwednet werden, ein kompatibles Inputfile zu generieren. Nachdem die Geometrie erstellt wurde, müssen nun alle Elemente einer "Physical Group" hinzugefügt werden. Dazu geht man im Menü auf `Geometry -> Physical Groups -> Add` und fügt dann die Punkte, Linien, Flächen oder Volumen einer Gruppe hinzu. Mit `e` wird die Gruppe gespeichert, mit `q` kann man die Eingabe abbrechen. Anschließend muss das Mesh erzeugt und gespeichert werden. Die von Gmsh erstellte `msh`-Datei muss nun noch um die Properties und Materials erweitert werden, ist sonst aber sofort kompatibel zu `bm_fem`.
+
+# Import des Modells in `bm_fem`
+Um das Modell zu importieren, muss zuerst ein Objekt `ModelIO` mit dem Pfad der Inputdatei als Parameter erzeugt werden. Die Methode `readModel` gibt ein `FemModel` mit allen Knoten und Elementen, die im Inputfile definiert sind, zurück. Danach können die Knoten und Elemente im Modell mit den `get` und `set` Befehlen angesprochen werden.
+```matlab
+io = ModelIO('validation_bridge_input.msh');
+model = io.readModel;
+```
+Der Elementtyp, der bei der Erstellung gewählt wird, kann, z.B. für ein linienförmiges Element mit 2 Knoten, mit 
+```matlab
+setElementTypeLine2n(typeName)
+``` 
+angepasst werden. `typeName` ist hier der Name eines bereits implementierten Elements.
