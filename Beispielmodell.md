@@ -3,7 +3,7 @@ Nachfolgend wird beschrieben, wie das Modell einer Brücke in `bm_fem` geladen w
 Zuerst wird das Modell geladen.
 
 ```matlab
- io = ModelIO('validation_bridge_input.msh');
+io = ModelIO('validation_bridge_input.msh');
 model = io.readModel;
 ```
 Die Auflagerbedingungen werden anhand der Teilmodelle definiert.
