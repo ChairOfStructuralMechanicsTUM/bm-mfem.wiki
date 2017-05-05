@@ -123,6 +123,6 @@ model = io.readModel;
 ```
 Der Elementtyp, der bei der Erstellung gewählt wird, kann, z.B. für ein linienförmiges Element mit 2 Knoten, mit 
 ```matlab
-setElementTypeLine2n(typeName)
+io.setElementTypeLine2n(typeName)
 ``` 
 angepasst werden. `typeName` ist hier der Name eines bereits implementierten Elements.
