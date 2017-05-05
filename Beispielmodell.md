@@ -4,26 +4,26 @@ Zuerst wird das Modell geladen.
 
 ```matlab
  io = ModelIO('validation_bridge_input.msh');
-            model = io.readModel;
+model = io.readModel;
 ```
 Die Auflagerbedingungen werden anhand der Teilmodelle definiert.
 ```matlab       
-            model.getModelPart('fixed_support').fixDof('DISPLACEMENT_X');
-            model.getModelPart('fixed_support').fixDof('DISPLACEMENT_Y');
-            model.getModelPart('roller_support').fixDof('DISPLACEMENT_Y');
-            model.getAllNodes.fixDof('DISPLACEMENT_Z');
+model.getModelPart('fixed_support').fixDof('DISPLACEMENT_X');
+model.getModelPart('fixed_support').fixDof('DISPLACEMENT_Y');
+model.getModelPart('roller_support').fixDof('DISPLACEMENT_Y');
+model.getAllNodes.fixDof('DISPLACEMENT_Z');
 ```
 Nun werden die Lasten definiert.
 ```matlab  
-            addPointLoad(model.getNodes([3 5 9 11]),10,[0 -1]);
-            addPointLoad(model.getNode(7),16,[0 -1]);
+addPointLoad(model.getNodes([3 5 9 11]),10,[0 -1]);
+addPointLoad(model.getNode(7),16,[0 -1]);
 ```
 Jetzt wird das System gelöst.
 ```matlab  
-            SimpleSolvingStrategy.solve(model);
+SimpleSolvingStrategy.solve(model);
 ```
 Die Ergebnisse können nun angezeigt werden
 ```matlab  
-            actualDisplacementX = model.getAllNodes.getDofValue('DISPLACEMENT_X');
-            actualDisplacementY = model.getAllNodes.getDofValue('DISPLACEMENT_Y');
+actualDisplacementX = model.getAllNodes.getDofValue('DISPLACEMENT_X');
+actualDisplacementY = model.getAllNodes.getDofValue('DISPLACEMENT_Y');
 ```
