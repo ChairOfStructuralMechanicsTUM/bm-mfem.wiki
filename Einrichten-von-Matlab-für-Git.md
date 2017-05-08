@@ -17,5 +17,5 @@ und `USERNAME` durch den Benutzernamen auf github ersetzen.
 * Das Repository muss mit Matlab verbunden werden, die vollständige Dokumentation ist verfügbar unter <https://de.mathworks.com/help/matlab/source-control.html> unter dem Stichwort *Git*.
 * In Matlab zum Ordner navigieren, in dem der Code abgelegt werden soll
 * Rechtsklick in der Ordneransicht und *Source Control -> Manage Files...* auswählen.
-* Im neu geöffneten Fenster unter *Source control integration* den Menüpunkt *Git* auswählen und im *Repository path* den Link zum gewünschten Repository eintragen. Ein Klick auf *Retrieve* klont den Code ins vorher ausgewählte Verzeichnis.
+* Im neu geöffneten Fenster unter *Source control integration* den Menüpunkt *Git* auswählen und im *Repository path* den Link zum gewünschten Repository eintragen. Dieser steht unter *Clone or download* auf der Hauptseite des Repositorys auf github.com. Ein Klick auf *Retrieve* klont den Code ins vorher ausgewählte Verzeichnis.
 * Die Ordneransicht in Matlab zeigt nun den Versionsstatus der einzelnen Dateien an. Ein grüner Kreis bedeutet, dass die Datei auf dem gleichen Stand wie das lokale Repository ist. Ein blaues Quadrat zeigt Änderungen an und ein weißer Kreis bedeutet, dass die Datei nicht versioniert ist. Dateien mit einem schwarzen Punkt werden von Git ignoriert.
