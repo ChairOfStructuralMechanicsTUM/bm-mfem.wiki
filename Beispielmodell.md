@@ -1,4 +1,4 @@
-Nachfolgend wird beschrieben, wie das Modell einer Brücke in `bm_fem` geladen werden kann und erste Berechnungen durchgeführt werden können. Das Inputfile ist [hier](https://github.com/ChairOfStructuralMechanicsTUM/bm-mfem/wiki/Modellimport#beispiel-eines-input-files) zu finden.
+Nachfolgend wird beschrieben, wie das Modell einer Brücke in `bm_fem` geladen werden kann und erste Berechnungen durchgeführt werden können. Das Inputfile ist [hier](https://github.com/ChairOfStructuralMechanicsTUM/bm-mfem/wiki/Modellimport#beispiel-eines-input-files) zu finden. Das Modell stammt aus [Felippa: Introduction to the Finite Element Methods, Kap. 21](http://www.colorado.edu/engineering/CAS/courses.d/IFEM.d/IFEM.Ch21.d/IFEM.Ch21.pdf).
 
 Zuerst wird das Modell geladen.
 
