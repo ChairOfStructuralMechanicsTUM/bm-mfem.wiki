@@ -17,6 +17,18 @@ Git kümmert sich um die Versionierung von Dateien und speichert neben ihrem Inh
 * Sobald ein Feature fertig ist, sollte ein Pull Request erstellt werden, um das Feature für Alle verfügbar zu machen.
 * Nicht mehr genutzte Branches sollten gelöscht werden.
 
+# Branches in Matlab
+Soll an einem Branch weitergearbeitet werden, der noch nicht im lokalen Repository existiert, müssen folgende Schritte durchgeführt werden:
+* Einen *Fetch* durchführen, um den neuesten Stand des Repositorys zu bekommen.
+* Im Menü *Source Control* auf *Branches* klicken.
+* Den Remote Branch aus dem Drop-Down-Menü auswählen. Die Remote Branches sind durch *refs/remotes/origin/* gekennzeichnet.
+* Auf den aktuellen Commit klicken.
+* Unter *Name* den Namen eingeben und auf *Create* klicken. Der neue Branch ist nun auch lokal verfügbar, zu erkennen an dem grün hinterlegten Namen in der Baumstruktur.
+* Den neu erstellten Branch aus dem Drop-Down-Menü auswählen und mit einem Klick auf *Switch* aktivieren.
+
+Um zu erfahren, auf welchen Remote Branch gepusht wird, kann man sich den Status unter *Source Control -> View Details* anzeigen lassen. Unter *Git information* steht unter *Current branch* der aktivierte lokale Branch. In der letzten Zeile werden der Status und die Unterschiede zum Remote Repository angezeit (z.B. *Coincident with /origin/master*). Wichtig: der aktuelle Stand wird nur nach einem *Fetch* angezeigt.
+
+
 # Workflow
 Bei neuen Features und Änderungen sollte nach dem [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow) vorgegangen werden. Ein kompletter Workflow mit der Versionsverwaltung von Matlab sieht so aus:
 1. Unter *Source Control -> Branches* einen neuen Branch erstellen. Als *Source* den gewünschten Stand auswählen und einen aussagekräftigen Namen eingeben. Nach der Erstellung unter *Branches* den Neuen auswählen und mit *Switch* aktivieren. Das Fenster kann nun geschlossen werden und alle weiteren Änderungen laufen unter dem neuen Branch.  
