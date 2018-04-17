@@ -28,7 +28,8 @@ function myTest(testCase)
     actualResult = 1 + 1;
     expectedResult = 2;
 
-    testCase.assertThat(actualResult, IsEqualTo(expectedResult, 'Within', AbsoluteTolerance(1e-7)))
+    testCase.assertThat(actualResult, IsEqualTo(expectedResult, ...
+        'Within', AbsoluteTolerance(1e-7)))
 end
 ```
 Hier wird geprüft ob das erwartete Ergebnis `expectedResult` mit dem berechneten Ergebis `actualResult` mit einer absoluten Toleranz von 1e-7 übereinstimmt.
